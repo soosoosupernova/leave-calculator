@@ -515,7 +515,7 @@
 
 <main class="wrap">
   <div class="page-head">
-    <h1>퇴사 전에, 남은 연차가 얼마인지 계산합니다</h1>
+    <h1>퇴사 전에,<br>남은 연차가 얼마인지 계산합니다</h1>
     <p class="lead">입사일과 퇴사 예정일만 넣으면 법정 연차와 미사용 연차수당이 바로 나옵니다. 회사가 안내한 숫자와 다르면 차액도 함께 확인하세요.</p>
     <div class="head-meta">
       <span>근로기준법 제60조 기준</span><i aria-hidden="true"></i>
@@ -1204,7 +1204,6 @@
     h += '<button type="button" class="btn btn-primary" data-copy="numbers">숫자 요약만 복사</button>';
     h += '<button type="button" class="btn btn-ghost" data-copy="all">전체 내용 복사</button>';
     h += '<button type="button" class="btn btn-ghost" data-action="print">📄 PDF로 저장</button>';
-    h += '<a class="btn btn-ghost" href="https://soosoosupernova.github.io/resume-rebuilder/" data-next="resume-rebuilder">이력서 한 줄 개조기</a>';
     h += '</div>';
     h += '<div class="tabs" role="tablist" aria-label="결과 자세히 보기">';
     for (i = 0; i < TABS.length; i++) {
@@ -1862,10 +1861,10 @@
   if (!h) { return; }
   var m = new Date().getMonth() + 1;
   var t = '';
-  if (m === 12) { t = '연말까지 못 쓴 연차, 수당으로 받을 수 있을까?'; }
-  else if (m === 1) { t = '연차수당, 얼마 나오는지 바로 계산'; }
-  else if (m === 2 || m === 3) { t = '퇴사 전 연차 정산, 빠뜨린 날 없는지 확인'; }
-  if (t) { h.textContent = t; }
+  if (m === 12) { t = '연말까지 못 쓴 연차,<br>수당으로 받을 수 있을까?'; }
+  else if (m === 1) { t = '연차수당,<br>얼마 나오는지 바로 계산'; }
+  else if (m === 2 || m === 3) { t = '퇴사 전 연차 정산,<br>빠뜨린 날 없는지 확인'; }
+  if (t) { h.innerHTML = t; }
 })();
 </script>
 </body>
