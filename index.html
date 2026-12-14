@@ -383,21 +383,6 @@
   /* 애드핏 자리(입력 패널 아래) — 배너 폭 320px을 확보하려고 좌우 여백은 안내 문구로 옮김 */
   .ad-top{padding:10px 0 4px}
   .ad-top .ad-note{margin:2px 0 0;padding:0 14px}
-  /* 추천 큐레이션 카드 */
-  .pick{padding:0;border-color:#BFDBFE;background:var(--blue-soft);overflow:hidden}
-  .pick-card{display:flex;flex-direction:column;align-items:stretch;padding:18px 16px 16px;color:var(--ink)}
-  .pick-card:hover{text-decoration:none}
-  .pick-head{display:flex;flex-wrap:wrap;align-items:center;gap:3px 7px}
-  .pick-tag{flex:none;font-size:12px;font-weight:600;color:var(--blue);background:#fff;border:1px solid #BFDBFE;border-radius:2px;padding:1px 7px}
-  .pick-src{font-size:12px;color:var(--mute)}
-  .pick-title{display:block;margin-top:10px;font-size:18px;font-weight:700;line-height:1.4;letter-spacing:-0.02em;color:var(--ink)}
-  .pick-card:hover .pick-title{text-decoration:underline;text-underline-offset:3px}
-  .pick-copy{display:block;margin-top:6px;font-size:13px;line-height:1.65;color:var(--body)}
-  .pick-cta{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;min-height:44px;margin-top:14px;padding:10px 16px;border-radius:3px;background:var(--blue2);color:#fff;font-size:14px;font-weight:600;letter-spacing:-0.01em}
-  .pick-card:hover .pick-cta{background:#1D4ED8}
-  .pick-arrow{font-size:15px;line-height:1}
-  .pick .ad-note{margin:0;padding:10px 16px;background:#fff;border-top:1px solid #DBEAFE}
-
   /* 다음 단계 연결 */
   .funnel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 10px;margin-top:10px;padding:12px 14px;background:var(--card);border:1px solid var(--line);border-radius:4px;color:var(--ink)}
   .funnel:hover{border-color:var(--line2);text-decoration:none}
@@ -458,16 +443,11 @@
   .guide-links a:hover{color:var(--ink);border-bottom-color:var(--ink)}
   @media (max-width:480px){
     .wrap{padding:0 16px}
-    .pick-title{font-size:17px}
   }
   /* 320px대 기기: 애드핏 배너 최소폭 320px을 확보하려고 광고 카드를 화면 폭에 꽉 채운다 */
   @media (max-width:359px){
     .ad-top{margin-left:-16px;margin-right:-16px;border-left:0;border-right:0;border-radius:0}
     .ad-top .ad-note{padding:0 16px}
-  }
-  /* 넓은 화면에서는 CTA를 카드 폭에 늘리지 않고 누를 수 있는 크기로 둔다 */
-  @media (min-width:901px){
-    .pick-cta{width:auto;min-width:240px;align-self:flex-start;padding-left:26px;padding-right:26px}
   }
   @media (max-width:900px){
     .layout{grid-template-columns:1fr}
@@ -486,7 +466,7 @@
   @media print{
     @page{margin:14mm}
     body{background:#fff}
-    .top,.col-form,.ad,.funnel,.faq,.guide,.acts,.toast,.link-btn,.quick,.tabs,.result-acts,.copy-opt,.pick,.page-head .lead,.head-meta,
+    .top,.col-form,.ad,.funnel,.faq,.guide,.acts,.toast,.link-btn,.quick,.tabs,.result-acts,.copy-opt,.page-head .lead,.head-meta,
     .seg-wrap,.draft-head .btn,.draft textarea,.accrual > summary,.draft-foot{display:none!important}
     .layout{display:block}
     .col-out{position:static}
